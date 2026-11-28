@@ -316,3 +316,5 @@ main>section.s-tight{padding:96px 0}
 .zz-card .chips2{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
 .zz-card .chips2 li{display:inline-block;padding:7px 14px;border-radius:999px;background:#EAF3FB;color:var(--blue);font:700 13.5px Inter,sans-serif}
 @media(max-width:900px){.zz{gap:24px}.zz:before{left:35px;top:20px;bottom:20px}.zz li{grid-template-columns:72px minmax(0,1fr);gap:18px;align-items:start}.zz-node{grid-column:1}.zz li:nth-child(n) .zz-card{grid-column:2;margin:0;padding:22px 22px 24px}.zz-card h3{font-size:22px}}
+.urg h2{max-width:none}
+@media(max-width:700px){.urg h2{font-size:clamp(23px,7vw,34px);white-space:nowrap}}
