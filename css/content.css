@@ -585,3 +585,4 @@ body.pm-lock{overflow:hidden}
 @media(max-width:900px){.sb-media{margin:-22px -22px 20px;height:140px}}
 .sb-media.left img{object-position:left center}
 .sb-media.lv{background:#0F096D;border-bottom-color:#0F096D}.sb-media.lv img{object-fit:contain}
+.sb-media.fed{background:#010D61;border-bottom-color:#010D61}
