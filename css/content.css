@@ -576,3 +576,12 @@ body.pm-lock{overflow:hidden}
 .sb-note{display:flex;align-items:center;justify-content:center;gap:8px;max-width:none;margin:28px auto 0;text-align:center;font-size:13.5px;line-height:1.5;color:var(--muted)}
 .sb-note:before{content:"i";flex:none;display:grid;place-items:center;width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;font:700 11px/1 Inter,sans-serif}
 @media(max-width:700px){.sb-note{align-items:flex-start;text-align:left;margin-top:22px}}
+/* subsidy cards: cover image strip */
+.sb-card{overflow:hidden}
+.sb-media{display:block;margin:-28px -28px 22px;height:150px;background:#F4F7FB;border-bottom:1px solid var(--line);overflow:hidden}
+.sb-media img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.sb-card:hover .sb-media img{transform:scale(1.03)}
+.sb-media.logo{background:#fff}.sb-media.logo img{object-fit:contain;padding:26px 30px}
+@media(max-width:900px){.sb-media{margin:-22px -22px 20px;height:140px}}
+.sb-media.left img{object-position:left center}
+.sb-media.lv{background:#0F096D;border-bottom-color:#0F096D}.sb-media.lv img{object-fit:contain}
