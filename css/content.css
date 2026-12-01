@@ -572,3 +572,4 @@ body.pm-lock{overflow:hidden}
 @media(max-width:800px){.rn-chg,.rn-go{grid-template-columns:1fr}.rn-date,.rn-tx{padding:24px}}
 .sb-vnote{padding:40px 0!important}
 @media(max-width:800px){.sb-vnote{padding:28px 0!important}.hq-band{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px 16px}.hq-ic{width:48px;height:48px}.hq-btn{grid-column:1/-1;margin-top:6px}.hq-tx h2{font-size:19px;line-height:1.25}}
+.fin-facts .stc b.fb{padding-top:0!important;border-top:0!important;display:block!important;font-size:clamp(24px,2.4vw,30px)}

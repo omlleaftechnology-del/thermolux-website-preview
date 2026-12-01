@@ -318,3 +318,5 @@ main>section.s-tight{padding:96px 0}
 @media(max-width:900px){.zz{gap:24px}.zz:before{left:35px;top:20px;bottom:20px}.zz li{grid-template-columns:72px minmax(0,1fr);gap:18px;align-items:start}.zz-node{grid-column:1}.zz li:nth-child(n) .zz-card{grid-column:2;margin:0;padding:22px 22px 24px}.zz-card h3{font-size:22px}}
 .urg h2{max-width:none}
 @media(max-width:700px){.urg h2{font-size:clamp(23px,7vw,34px);white-space:nowrap}}
+@media(max-width:700px){.zz-card .acts .btn{justify-content:center;text-align:center;white-space:nowrap;padding:0 10px;font-size:13.5px;letter-spacing:-.01em}}
+@media(max-width:369px){.zz-card .acts .btn{white-space:normal;line-height:1.25}}

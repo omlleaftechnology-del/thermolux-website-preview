@@ -344,3 +344,5 @@
 .card .go{padding-top:16px}
 .card .body{padding:22px 18px}
 }
+@media(max-width:520px){.aidres{flex-wrap:wrap;row-gap:4px}.aidres b{margin-left:auto;font-size:clamp(24px,7.2vw,32px)}}
+@media(max-width:700px){.results{padding-bottom:56px}}
