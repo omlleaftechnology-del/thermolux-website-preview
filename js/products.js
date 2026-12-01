@@ -5088,7 +5088,7 @@ window.PRODUCT_DETAILS={
   }
  },
  "comfortmaker-dlcera": {
-  "brochure": "https://cdn.shopify.com/s/files/1/0715/1694/6724/files/BROCHURE_FR_-_COMFORTMAKER.pdf",
+  "brochure": "docs/brochure-comfortmaker-fr.pdf",
   "fr": {
    "intro": "Détails techniques Compresseur Inverter Wifi Modes: Cool, Heat, Dry, Fan, Auto Quatre vitesses de ventilateur Commande de volet haut-bas (fixe ou pivotant) Dégivrer Mode de panne de courant Mode veille Mode Turbo Mode JE RESSENS Mode écologique SEER: 17.6 EER: 11.2 HSPF: 10.6 Niveau sonore: 25",
    "why": [
@@ -10488,3 +10488,6 @@ window.LANG=/\/en\//.test(location.pathname)?"en":"fr";
 if(window.LANG=="en")window.PRODUCTS.forEach(function(p){p.img="../"+p.img;if(p.imgs)p.imgs=p.imgs.map(function(s){return"../"+s})});
 // Accessories (exchangers, humidifiers, thermostats) always come last in the catalogue.
 window.PRODUCTS=window.PRODUCTS.map(function(p,i){return{p:p,i:i}}).sort(function(a,b){return (!!a.p.acc-!!b.p.acc)||a.i-b.i}).map(function(x){return x.p});
+
+/* local brochure paths are relative to the site root; EN pages live one folder down */
+window.bro=function(u){return u&&!/^(https?:)?\/\//.test(u)&&/\/en\//.test(location.pathname)?"../"+u:u};
