@@ -18,8 +18,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=182">
-<link rel="stylesheet" href="css/catalogue.css?v=108">
+<link rel="stylesheet" href="css/site.css?v=183">
+<link rel="stylesheet" href="css/catalogue.css?v=109">
 </head>
 <body>
 <div id="site-header"></div>
@@ -72,7 +72,7 @@
 </main>
 
 <div id="site-footer"></div>
-<script src="js/layout.js?v=153"></script>
+<script src="js/layout.js?v=154"></script>
 <script src="js/subsidies.js?v=235"></script>
 <script src="js/products.js?v=241"></script>
 <script>
@@ -126,7 +126,7 @@
  }
  function reset(){$("filters").reset();$("q").value="";apply()}
  $("filters").addEventListener("change",apply);$("q").addEventListener("input",apply);$("reset").onclick=reset;$("reset2").onclick=reset;$("sort").onchange=sort;
- var qt=new URLSearchParams(location.search).get("type"),qr=qt&&document.querySelector('input[name="type"][value="'+qt+'"]');if(qr)qr.checked=true;
+ var qt=new URLSearchParams(location.search).get("type"),qr=qt&&[].filter.call(document.querySelectorAll('input[name="type"]'),function(e){return e.value==qt})[0];if(qr)qr.checked=true;
  var qb=new URLSearchParams(location.search).get("brand");if(qb)document.querySelectorAll('input[name="brand"]').forEach(function(e){if(e.value==qb)e.checked=true});
  apply();
 })();

@@ -639,3 +639,4 @@ body:has(.qbar.on) .totop{bottom:100px}
 .gcta:hover{border-color:transparent;box-shadow:0 28px 56px -28px rgba(10,31,61,.8)}
 .gcta-g{background:#fff}.gcta-t span{color:#C9D6E6}.gcta-btn{position:relative;z-index:1}
 @media(max-width:700px){.cta-band{padding:52px 0!important}.cta-band h2{margin-bottom:0}}
+@media(min-width:521px){.vz-row{grid-template-columns:auto 1fr auto}.vz-row span{min-width:148px}}
